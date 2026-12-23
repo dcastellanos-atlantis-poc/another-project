@@ -1,0 +1,7 @@
+name: another-project-non-critical
+runtime:
+  name: python
+  options:
+    toolchain: uv
+    virtualenv: .venv
+description: Fake stack for the Atlantis PoC (IDP-73), iteration 6 (second repo, environment non-critical)

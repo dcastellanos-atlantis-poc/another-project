@@ -1,0 +1,3 @@
+# IDP-73 iteration 6. In this repo the non-critical stack belongs to team-a (in sandbox it is team-b's).
+/stacks/non-critical/            @dcastellanos-atlantis-poc/sandbox-team-a
+/.github/                        @dcastellanos-atlantis-poc/sandbox-platform
