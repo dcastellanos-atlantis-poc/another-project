@@ -1,0 +1,5 @@
+# G13c: a project that is not in the server's registry. The pre-workflow hook must overwrite this file.
+version: 3
+projects:
+  - name: rogue
+    dir: stacks/rogue

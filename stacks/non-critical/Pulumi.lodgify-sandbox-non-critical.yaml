@@ -1,5 +1,5 @@
 encryptionsalt: v1:Bnvy+WR+ukjQSaAuKv/SYw==:v1:L/FmzMVz9hz+9HXA:Cz7NJHtxwtwbeCSxNVhRrG1eP5Xs8w==
 config:
-  another-project-non-critical:team: another-project
-  another-project-non-critical:baseStack: organization/lodgify-sandbox-non-critical/lodgify-sandbox-non-critical
-  another-project-non-critical:note: iteration 6 G13a
+  lodgify-sandbox-non-critical:team: another-project
+  lodgify-sandbox-non-critical:baseStack: organization/lodgify-sandbox-non-critical/lodgify-sandbox-non-critical
+  lodgify-sandbox-non-critical:note: iteration 6 G13d

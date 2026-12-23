@@ -1,4 +1,4 @@
-name: another-project-non-critical
+name: lodgify-sandbox-non-critical
 runtime:
   name: python
   options:
